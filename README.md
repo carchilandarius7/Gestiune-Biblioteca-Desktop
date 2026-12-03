@@ -7,7 +7,7 @@ Aplicație desktop pentru evidența fondului de carte, a cititorilor și a opera
 
 ## 🎨 Prototip Interactiv (Figma)
 
-* **Accesează prototipul interactiv:** [Deschide Proiectul Figma](PUNE_AICI_LINKUL_FIGMA)
+* **Accesează prototipul interactiv:** [Deschide Proiectul Figma](https://www.figma.com/design/DaTAY6AQgziPy3TvAV35hi/Untitled?node-id=0-1&t=wPHybShMlrEHyAUI-1)
 * **Exporturi offline:** Disponibile în directorul [`prototype/`](prototype/) (`Proiect.pdf`, `Proiect.png`).
 
 ---
