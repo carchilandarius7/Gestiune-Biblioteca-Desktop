@@ -1,0 +1,59 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="640" rx="16" fill="#F8FAFC" />
+  
+  
+  <rect x="240" y="40" width="480" height="560" rx="14" fill="#FFFFFF" stroke="#3B5978" stroke-width="2" />
+  <text x="330" y="74" fill="#1E293B" font-family="Inter, sans-serif" font-size="16" font-weight="800">Sistem: Gestiune Bibliotecă Desktop</text>
+
+  
+  <g id="Actor_Bibliotecar">
+    <circle cx="100" cy="240" r="22" fill="#EFF4F8" stroke="#3B5978" stroke-width="2.5" />
+    <line x1="100" y1="262" x2="100" y2="330" stroke="#3B5978" stroke-width="2.5" />
+    <line x1="65" y1="285" x2="135" y2="285" stroke="#3B5978" stroke-width="2.5" />
+    <line x1="100" y1="330" x2="72" y2="375" stroke="#3B5978" stroke-width="2.5" />
+    <line x1="100" y1="330" x2="128" y2="375" stroke="#3B5978" stroke-width="2.5" />
+    <text x="54" y="402" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="700">Bibliotecar</text>
+  </g>
+
+  
+  <g id="Actor_Cititor">
+    <circle cx="860" cy="310" r="22" fill="#E6F2EE" stroke="#3D6B5E" stroke-width="2.5" />
+    <line x1="860" y1="332" x2="860" y2="400" stroke="#3D6B5E" stroke-width="2.5" />
+    <line x1="825" y1="355" x2="895" y2="355" stroke="#3D6B5E" stroke-width="2.5" />
+    <line x1="860" y1="400" x2="832" y2="445" stroke="#3D6B5E" stroke-width="2.5" />
+    <line x1="860" y1="400" x2="888" y2="445" stroke="#3D6B5E" stroke-width="2.5" />
+    <text x="836" y="472" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="700">Cititor</text>
+  </g>
+
+  
+  <ellipse cx="480" cy="130" rx="145" ry="30" fill="#EFF4F8" stroke="#3B5978" stroke-width="1.8" />
+  <text x="382" y="135" fill="#1E293B" font-family="Inter, sans-serif" font-size="13" font-weight="600">UC1: Înregistrare carte nouă</text>
+
+  <ellipse cx="480" cy="215" rx="145" ry="30" fill="#EFF4F8" stroke="#3B5978" stroke-width="1.8" />
+  <text x="372" y="220" fill="#1E293B" font-family="Inter, sans-serif" font-size="13" font-weight="600">UC2: Căutare și filtrare catalog</text>
+
+  <ellipse cx="480" cy="300" rx="145" ry="30" fill="#EFF4F8" stroke="#3B5978" stroke-width="1.8" />
+  <text x="380" y="305" fill="#1E293B" font-family="Inter, sans-serif" font-size="13" font-weight="600">UC3: Înregistrare împrumut</text>
+
+  <ellipse cx="480" cy="385" rx="145" ry="30" fill="#EFF4F8" stroke="#3B5978" stroke-width="1.8" />
+  <text x="394" y="390" fill="#1E293B" font-family="Inter, sans-serif" font-size="13" font-weight="600">UC4: Înregistrare retur</text>
+
+  <ellipse cx="480" cy="470" rx="145" ry="30" fill="#EFF4F8" stroke="#3B5978" stroke-width="1.8" />
+  <text x="390" y="475" fill="#1E293B" font-family="Inter, sans-serif" font-size="13" font-weight="600">UC5: Gestionare cititori</text>
+
+  <ellipse cx="480" cy="550" rx="145" ry="30" fill="#EFF4F8" stroke="#3B5978" stroke-width="1.8" />
+  <text x="395" y="555" fill="#1E293B" font-family="Inter, sans-serif" font-size="13" font-weight="600">UC6: Generare rapoarte</text>
+
+  
+  <line x1="135" y1="275" x2="335" y2="130" stroke="#64748B" stroke-width="1.5" />
+  <line x1="135" y1="285" x2="335" y2="215" stroke="#64748B" stroke-width="1.5" />
+  <line x1="135" y1="295" x2="335" y2="300" stroke="#64748B" stroke-width="1.5" />
+  <line x1="135" y1="305" x2="335" y2="385" stroke="#64748B" stroke-width="1.5" />
+  <line x1="135" y1="315" x2="335" y2="470" stroke="#64748B" stroke-width="1.5" />
+  <line x1="135" y1="325" x2="335" y2="550" stroke="#64748B" stroke-width="1.5" />
+
+  
+  <line x1="825" y1="345" x2="625" y2="215" stroke="#3D6B5E" stroke-width="1.5" />
+  <line x1="825" y1="355" x2="625" y2="300" stroke="#3D6B5E" stroke-width="1.5" />
+  <line x1="825" y1="365" x2="625" y2="385" stroke="#3D6B5E" stroke-width="1.5" />
+</svg>
